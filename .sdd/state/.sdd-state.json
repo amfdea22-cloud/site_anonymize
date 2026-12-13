@@ -1,0 +1,28 @@
+{
+  "$comment": "Estado de bootstrap criado manualmente para revisão. /sdd-init deve validar, normalizar ou sobrescrever este arquivo conforme o schema oficial do engine.",
+  "schemaVersion": 1,
+  "bootstrap": true,
+  "project": "site_anonymize",
+  "phase": "uninitialized",
+  "previousPhase": null,
+  "language": "pt-BR",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "artifacts": {
+    "engine": null,
+    "architecture": "docs/arquitetura.md",
+    "spec": null,
+    "discovery": null,
+    "stories": [],
+    "reviews": []
+  },
+  "gate": {
+    "status": "blocked",
+    "reason": "Projeto sem .sdd/engine; execute /sdd-init antes de qualquer fase."
+  },
+  "nextAction": "/sdd-init",
+  "notes": [
+    "Idioma padrão obrigatório aplicado: pt-BR (docs/arquitetura.md ainda não existia na criação).",
+    "docs/arquitetura.md foi gerado por análise estática do código (índice 66ed9bd)."
+  ]
+}
