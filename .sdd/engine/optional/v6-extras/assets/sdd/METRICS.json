@@ -1,0 +1,23 @@
+{
+  "project_name": "PROJECT_NAME",
+  "total_stages_completed": 0,
+  "first_pass_approvals": 0,
+  "human_revisions_requested": 0,
+  "total_auto_fix_retries": 0,
+  "bugs_fixed_via_sdd": 0,
+  "change_requests_delivered": 0,
+  "brainstorms_completed": 0,
+  "finops": {
+    "estimated_tokens_in": 0,
+    "estimated_tokens_out": 0,
+    "estimated_cost_usd": 0.0,
+    "by_persona": {
+      "architect": { "tokens": 0, "cost_usd": 0.0 },
+      "ui-ux-designer": { "tokens": 0, "cost_usd": 0.0 },
+      "tdd-engineer": { "tokens": 0, "cost_usd": 0.0 },
+      "implementer": { "tokens": 0, "cost_usd": 0.0 },
+      "devils-advocate": { "tokens": 0, "cost_usd": 0.0 }
+    }
+  },
+  "stage_history": []
+}
