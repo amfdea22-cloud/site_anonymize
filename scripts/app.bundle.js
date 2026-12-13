@@ -1,4 +1,4 @@
-// Generated from modular scripts/ (icons.js, data.js, sections.js, modals.js, main.js)
+// Generated from modular scripts/ (icons.js, i18n.js, data.js, sections.js, areas.js, modals.js, main.js)
 (() => {
 'use strict';
 // @ts-check
