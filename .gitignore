@@ -15,3 +15,7 @@ Thumbs.db
 .sdd-legacy-backup/
 design-prototypes/
 # SDD:END
+
+# Python bytecode (scripts do SDD)
+__pycache__/
+*.pyc
